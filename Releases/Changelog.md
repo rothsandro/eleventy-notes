@@ -12,6 +12,7 @@ tags: [release]
 
 **October 31, 2026**
 
+- ✨ **Diagrams**: Mermaid diagrams are now supported.
 - 🐛 **Page Navigation**: Fixed language attribute.
 - 🐛 **Page Navigation**: Fixed handling of folders.
 - 🐛 **Queries**: Fixed sorting of text values.
