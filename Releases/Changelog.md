@@ -4,6 +4,10 @@ tags: [release]
 
 <!-- Use emojis from https://gitmoji.dev/ -->
 
+## to be released
+
+- ⬆️ **Eleventy**: Updated Eleventy to 3.2.0
+
 ## Version 0.37.1
 
 **October 31, 2026**
